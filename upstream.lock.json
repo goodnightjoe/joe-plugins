@@ -2,12 +2,12 @@
   "emil-design-eng": {
     "repo": "emilkowalski/skills",
     "ref": "main",
-    "commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b"
+    "commit": "8191efe18fc813cc77854c0b7dc10960d18130fa"
   },
   "impeccable": {
     "repo": "pbakaus/impeccable",
     "ref": "main",
-    "commit": "33b3a1724d2b6af8bb89c3a26058d36129cb0583"
+    "commit": "bd7958fb298fbef62e3810e09b40800268edbfde"
   },
   "shadcn": {
     "repo": "shadcn-ui/ui",
